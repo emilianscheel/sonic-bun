@@ -1,6 +1,13 @@
-# sonic-bun
+# sonic-bun 🚀
 
 A minimalist, high-performance Sonic TCP client for the Bun runtime.
+
+[![npm version](https://img.shields.io/npm/v/sonic-bun.svg?style=flat-square)](https://www.npmjs.com/package/sonic-bun)
+[![install size](https://img.shields.io/bundlephobia/min/sonic-bun?style=flat-square)](https://bundlephobia.com/package/sonic-bun)
+[![npm downloads](https://img.shields.io/npm/dm/sonic-bun.svg?style=flat-square)](https://www.npmjs.com/package/sonic-bun)
+[![license](https://img.shields.io/npm/l/sonic-bun.svg?style=flat-square)](https://github.com/emilianscheel/sonic-bun/blob/main/LICENSE)
+
+[valeriansaliou/sonic](https://github.com/valeriansaliou/sonic/tree/master)
 
 ## Installation
 
